@@ -170,19 +170,33 @@ Dukungan sistem: Bisa berjalan di perangkat yang belum di‑root maupun yang sud
 📝 Catatan Penutup (Kesimpulan Pribadi)
  
 1. 🎧 RootlessViPER4Android FX adalah impian bagi penggemar audio yang tidak ingin melakukan root pada ponselnya.
+
 2. 🆓 Hal yang paling berharga adalah aplikasi ini bersifat gratis dan terbuka untuk semua orang.
+
 3. 🌌 Fitur convolver dan gema ruangan adalah hal yang paling menarik bagi saya, karena saya sangat suka bereksperimen dengan impulse response.
+
 4. 📚 Bagi pemula, langkah aktivasi pertama mungkin terasa sulit, tapi setelah berhasil, semua usaha itu akan terbayar.
+
 5. 🤝 Komunitas yang saling berbagi preset sangat membantu kita untuk belajar lebih cepat.
+
 6. ⚡ Kita harus bijak saat mengaktifkan efek, karena terlalu banyak efek justru bisa membuat suara menjadi buruk dan menghabiskan baterai.
+
 7. 🎸 Fitur bass sangat cocok untuk orang yang menyukai musik dengan nada rendah yang dalam.
+
 8. 🎞️ Fitur vintage tape sangat cocok untuk orang yang menyukai nuansa musik analog yang hangat.
+
 9. 🗣️ Fitur voice isolation sangat berguna untuk membuat karaoke dan mendengarkan dialog dengan lebih jelas.
+
 10. 📊 Equalizer yang lengkap memungkinkan kita untuk menyesuaikan suara sepenuhnya sesuai selera pribadi.
+
 11. 🎧 Fitur DDC bisa memperbaiki kualitas suara dari headphone yang kita miliki.
+
 12. ⚠️ Kita harus menyadari batasan aplikasi ini, terutama untuk aplikasi streaming yang memblokir audio.
+
 13. 📱 Setiap ponsel memiliki karakter suara yang berbeda, jadi preset yang bagus di ponsel orang lain belum tentu bagus di ponsel kita.
+
 14. 🧪 Eksperimen adalah kunci utama! Kita harus terus mencoba pengaturan yang berbeda untuk menemukan suara yang paling kita sukai.
+
 15. 💖 Aplikasi ini membuktikan bahwa kita tetap bisa menikmati pemrosesan audio berkualitas tinggi tanpa harus merusak sistem ponsel kita.
  
 🔗 Sumber Resmi
